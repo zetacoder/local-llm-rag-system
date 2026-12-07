@@ -79,41 +79,6 @@ nomic-embed-text
 
 ---
 
-## How It Works
-
-```text
-Markdown Documents
-       │
-       ▼
-Document Chunking
-       │
-       ▼
-Embedding Generation
-       │
-       ▼
-Vector Creation
-       │
-       ▼
-Question Embedding
-       │
-       ▼
-Cosine Similarity Search
-       │
-       ▼
-Top-K Retrieval (k=3)
-       │
-       ▼
-Context Construction
-       │
-       ▼
-Local LLM
-       │
-       ▼
-Grounded Answer
-```
-
----
-
 ## Project Structure
 
 ```text
